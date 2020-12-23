@@ -1,0 +1,9 @@
+{
+  "prefix": "!",
+  "owner_ids": [],
+  "log_channel_name": "mod-logs",
+  "warn_limit": 3,
+  "welcome_channel_name": "general"
+}
+
+# add note
